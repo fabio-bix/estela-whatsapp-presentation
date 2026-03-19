@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { CardAccent } from '../components/CardAccent';
-import { Trophy, Medal, ShieldX, Building2, Zap, Wrench, MessageCircle } from 'lucide-react';
+import { Trophy, Medal, Building2, Zap, Wrench, MessageCircle } from 'lucide-react';
 
 export default function Slide07Recommendation() {
   return (
